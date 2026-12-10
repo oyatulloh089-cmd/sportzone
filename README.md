@@ -4,6 +4,9 @@ Zamonaviy, premium darajadagi sport e-commerce frontend. React + Vite asosida
 qurilgan, glassmorphism (blur) effektlari, gradient yorug'liklar, silliq
 animatsiyalar va to'liq mobil moslashuv bilan.
 
+**Jonli sayt:** https://oyatulloh089-cmd.github.io/sportzone/
+**Manba kodi:** https://github.com/oyatulloh089-cmd/sportzone
+
 ## Ishga tushirish
 
 ```bash
